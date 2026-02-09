@@ -1,6 +1,6 @@
 // ================= CESIUM TOKEN =================
 Cesium.Ion.defaultAccessToken =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI5MDZhYWE2MS1hM2IyLTRjMzYtODM1My03MzU4YzYzZmIwNGYiLCJpZCI6MzcwNDg4LCJpYXQiOjE3Njg4MzQ2NDl9.-cUpJ48AAahFj1_F2mnFwKWxnDgcgS0MrxLWRAFANUE";
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.vamshieyJqdGkiOiI5MDZhYWE2MS1hM2IyLTRjMzYtODM1My03MzU4YzYzZmIwNGYiLCJpZCI6MzcwNDg4LCJpYXQiOjE3Njg4MzQ2NDl9.-cUpJ48AAahFj1_F2mnFwKWxnDgcgS0MrxLWRAFANUE";
 
 
 // ================= VIEWER =================
