@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drone Delivery Path Organizer</title>
+
+  <!-- Cesium -->
+  <script src="https://cesium.com/downloads/cesiumjs/releases/1.111/Build/Cesium/Cesium.js"></script>
+  <link href="https://cesium.com/downloads/cesiumjs/releases/1.111/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+
+  <style>
+    html, body, #cesiumContainer {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    #ui {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      z-index: 100;
+      background: rgba(0,0,0,0.75);
+      color: white;
+      padding: 14px 18px;
+      border-radius: 10px;
+      width: 280px;
+    }
+
+    #ui h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+
+    #ui p {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="ui">
+    <h2>🚁 Drone Delivery UI</h2>
+    <p>1️⃣ Click pickup location</p>
+    <p>2️⃣ Click drop location</p>
+    <p>📍 Path auto-planned</p>
+  </div>
+
+  <div id="cesiumContainer"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
